@@ -48,6 +48,11 @@
   "services": {
     "facials": [
       {
+        "name": "Holiday Glow Special",
+        "price": "100",
+        "duration": "2h15"
+      },
+      {
         "name": "Signature Facial",
         "price": "$80",
         "duration": "1h15"
@@ -64,7 +69,7 @@
       },
       {
         "name": "Couples Facial",
-        "price": "$90",
+        "price": "$90 each",
         "duration": "1h"
       },
       {
@@ -74,7 +79,7 @@
       },
       {
         "name": "LED Light Therapy add-on",
-        "price": "$5",
+        "price": "$10",
         "duration": ""
       },
       {
@@ -93,6 +98,11 @@
         "name": "Eyelash Lift",
         "price": "$45",
         "duration": "30m"
+      },
+      {
+        "name": "Eyelash lift and tint + Signature Facial",
+        "price": "$140",
+        "duration": "2h15"
       }
     ],
     "brows": [
