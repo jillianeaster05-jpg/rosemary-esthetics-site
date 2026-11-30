@@ -95,14 +95,14 @@
         "duration": "45m"
       },
       {
-        "name": "Eyelash Lift",
-        "price": "$45",
-        "duration": "30m"
-      },
-      {
         "name": "Eyelash lift and tint + Signature Facial",
         "price": "$140",
         "duration": "2h15"
+      },
+      {
+        "name": "Eyelash Lift",
+        "price": "$45",
+        "duration": "30m"
       }
     ],
     "brows": [
